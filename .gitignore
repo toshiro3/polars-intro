@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# uv / venv
+.venv/
+
+# 生成されるデータファイル
+sample.csv
+sample.parquet
+
+# OS
+.DS_Store
